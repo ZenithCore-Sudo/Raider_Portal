@@ -2,7 +2,6 @@
  "config": {
   "lockdownMessage": "This portal is locked right now.. Check Back Later",
   "lockdownShowHelp": false,
-  "testingMode": true,
   "testingTabs": [
    "apps",
    "tools",
